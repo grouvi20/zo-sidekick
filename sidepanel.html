@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Zo Sidekick</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button id="toggle-history" class="icon-btn" title="История">☰</button>
+      <div class="brand">
+        <span class="dot"></span>
+        <span class="brand-name">Zo Sidekick</span>
+      </div>
+      <div class="topbar-actions">
+        <button id="new-chat" class="icon-btn" title="Новый чат">＋</button>
+        <button id="open-options" class="icon-btn" title="Настройки">⚙</button>
+      </div>
+    </header>
+
+    <aside id="history-panel" class="history-panel" hidden>
+      <div class="history-header">
+        <span>Прошлые чаты</span>
+        <button id="close-history" class="icon-btn">✕</button>
+      </div>
+      <ul id="history-list" class="history-list"></ul>
+    </aside>
+
+    <div id="banner" class="banner" hidden></div>
+
+    <main id="messages" class="messages"></main>
+
+    <form id="composer" class="composer" autocomplete="off">
+      <label class="page-toggle">
+        <input type="checkbox" id="include-page" checked />
+        <span>прикладывать страницу</span>
+      </label>
+      <div class="input-row">
+        <textarea
+          id="input"
+          rows="2"
+          placeholder="Спроси что-нибудь про эту страницу… (Enter — отправить, Shift+Enter — перенос)"
+        ></textarea>
+        <button type="submit" id="send" class="primary-btn">→</button>
+        <button type="button" id="stop" class="stop-btn" hidden>⏹</button>
+      </div>
+    </form>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
